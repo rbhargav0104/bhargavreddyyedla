@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bhargavreddyyedla.vercel.app/sitemap.xml
+Sitemap: https://rbhargav0104.github.io/bhargavreddyyedla/sitemap.xml
